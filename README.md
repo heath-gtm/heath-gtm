@@ -28,7 +28,7 @@ The work sorts three ways:
 mkdir -p ~/.claude/skills/<name> && curl -fsSL https://raw.githubusercontent.com/heath-gtm/Skill-Builder/main/skills/<name>/SKILL.md -o ~/.claude/skills/<name>/SKILL.md
 ```
 
-Every skill carries a "customize this for yourself" block, because one wired to my CRM fields is useless to you. The catalog is at [thesalesoperator.ai/skills](https://thesalesoperator.ai/skills).
+Every skill carries a "customize this for yourself" block, because one wired to my CRM fields is useless to you. The catalog is at [theaisalesclub.com/tools](https://theaisalesclub.com/tools).
 
 Three kits live under [Built-GTM](https://github.com/Built-GTM):
 
@@ -52,8 +52,8 @@ How much context an agent actually needs before more of it stops helping. The re
 
 ## Elsewhere
 
-- [thesalesoperator.ai](https://thesalesoperator.ai) for the writing, the playbooks and the skills
-- [Build Better](https://thesalesoperator.ai/show), a Sell Better production
+- [theaisalesclub.com](https://theaisalesclub.com) for the writing, the playbooks and the skills
+- [Build Better](https://theaisalesclub.com/show), a Sell Better production
 - [LinkedIn](https://www.linkedin.com/in/heaththesalesoperator), where most of the conversation happens
 
 Put AI to work in sales. Keep the reps in the room.
